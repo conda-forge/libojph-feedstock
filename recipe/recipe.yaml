@@ -1,5 +1,5 @@
 context:
-  version: "1.2.2"
+  version: "1.2.3"
 
 package:
   name: libojph
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/hmaarrfk/OpenJPH/archive/refs/tags/ojph-${{ version }}.tar.gz
-  sha256: 5cd10473e676e415cf9337d9e7970345942104c499a56da07c87efc865f05c1d
+  sha256: 316eacf13be9d217e7cd9b688eb9c0ee3b7a890291556ec92020ad5c8f42ba80
 
 build:
   number: 0
